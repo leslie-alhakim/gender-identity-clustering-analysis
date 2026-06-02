@@ -19,7 +19,7 @@ were associated with differences in:
 - **Self-Esteem**
 - **Depression**
 
-The dataset included **195 children in grades 4–7**, and multiple clustering attempts were evaluated to determine the most meaningful structure. :contentReference[oaicite:0]{index=0}
+The dataset included **195 children in grades 4–7**, and multiple clustering attempts were evaluated to determine the most meaningful structure.
 
 ---
 
