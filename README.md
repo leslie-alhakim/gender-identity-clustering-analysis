@@ -66,7 +66,7 @@ Created a **Cluster-Based Adjustment Index** to quantify differences in psycholo
 - Lowest depression
 - Consistent psychological adjustment across participants. :contentReference[oaicite:5]{index=5}
 
-📌 A novel **Cluster-Based Adjustment Index** was developed to better understand variability in adjustment across groups. :contentReference[oaicite:6]{index=6}
+📌 A novel **Cluster-Based Adjustment Index** was developed to better understand variability in adjustment across groups.
 
 ---
 
