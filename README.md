@@ -85,11 +85,3 @@ Created a **Cluster-Based Adjustment Index** to quantify differences in psycholo
 ## Data Availability
 
 The original dataset is **not publicly shared** due to research and privacy considerations.
-## 👩‍💻 Author
-
-**Leslie Alhakim**  
-M.S. Data Science Candidate | Psychology Researcher | Healthcare Analytics  
-St. John’s University
-
-**Research Interests:**  
-Machine Learning • Psychology • Healthcare Analytics • Behavioral Data Science
